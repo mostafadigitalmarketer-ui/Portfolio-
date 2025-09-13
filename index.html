@@ -1,0 +1,815 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light" style=""><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dr. Shirin's Digital Marketing Strategy Blueprint</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@1/css/pico.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&amp;family=Open+Sans:wght@300;400;600;700&amp;display=swap" rel="stylesheet">
+    <style>
+      body {
+        max-width: 880px;
+        margin: 0 auto;
+        padding: 32px 80px;
+        position: relative;
+        box-sizing: border-box;
+        font-family: 'Open Sans', Arial, sans-serif;
+        line-height: 1.6;
+        color: #333;
+        background: white;
+      }
+
+      .arabic {
+        font-family: 'Cairo', Arial, sans-serif;
+        direction: rtl;
+        text-align: right;
+      }
+
+      .bilingual {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 20px;
+      }
+
+      .bilingual .english {
+        flex: 1;
+        text-align: left;
+      }
+
+      .bilingual .arabic {
+        flex: 1;
+        text-align: right;
+        margin-left: 20px;
+      }
+
+      h1 {
+        color: #2563eb;
+        text-align: center;
+        border-bottom: 3px solid #2563eb;
+        padding-bottom: 15px;
+        margin-bottom: 30px;
+        font-size: 2.2em;
+      }
+
+      h2 {
+        color: #2563eb;
+        border-left: 4px solid #2563eb;
+        padding-left: 15px;
+        margin-top: 40px;
+        margin-bottom: 20px;
+        background: #f8fafc;
+        padding-top: 10px;
+        padding-bottom: 10px;
+      }
+
+      h3 {
+        color: #1e40af;
+        margin-top: 25px;
+        margin-bottom: 15px;
+      }
+
+      .header-info {
+        text-align: center;
+        margin-bottom: 40px;
+        padding: 20px;
+        background: #f1f5f9;
+        border-radius: 5px;
+      }
+
+      .budget-highlight {
+        color: #dc2626;
+        font-weight: bold;
+        font-size: 1.1em;
+      }
+
+      .toc {
+        background: #f8fafc;
+        padding: 25px;
+        margin: 30px 0;
+        border: 1px solid #e2e8f0;
+      }
+
+      .toc ul {
+        list-style: none;
+        padding: 0;
+      }
+
+      .toc li {
+        margin: 8px 0;
+        padding: 5px 0;
+        border-bottom: 1px dotted #cbd5e1;
+      }
+
+      .toc a {
+        text-decoration: none;
+        color: #2563eb;
+        font-weight: 500;
+      }
+
+      .toc a:hover {
+        color: #1d4ed8;
+      }
+
+      .pillars-grid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+        margin: 20px 0;
+      }
+
+      .pillar-item {
+        background: #f1f5f9;
+        padding: 20px;
+        text-align: center;
+        border: 1px solid #e2e8f0;
+        border-radius: 5px;
+      }
+
+      .pillar-item h4 {
+        color: #2563eb;
+        margin-bottom: 10px;
+      }
+
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        margin: 20px 0;
+        font-size: 0.95em;
+      }
+
+      th,
+      td {
+        border: 1px solid #d1d5db;
+        padding: 12px 8px;
+        text-align: left;
+      }
+
+      th {
+        background: #2563eb;
+        color: white;
+        font-weight: 600;
+      }
+
+      tr:nth-child(even) {
+        background: #f8fafc;
+      }
+
+      .arabic-cell {
+        direction: rtl;
+        text-align: right;
+        font-family: 'Cairo', Arial, sans-serif;
+      }
+
+      .budget-table th {
+        background: #dc2626;
+      }
+
+      .total-row {
+        background: #fee2e2 !important;
+        font-weight: bold;
+      }
+
+      .testimonial {
+        background: #f0f9ff;
+        border-left: 4px solid #0ea5e9;
+        padding: 20px;
+        margin: 15px 0;
+        font-style: italic;
+      }
+
+      .testimonial .arabic {
+        margin-top: 10px;
+        font-style: normal;
+      }
+
+      .week-schedule {
+        background: #f8fafc;
+        padding: 15px;
+        margin: 10px 0;
+        border-left: 3px solid #2563eb;
+      }
+
+      .swot-grid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+        margin: 20px 0;
+      }
+
+      .swot-item {
+        padding: 20px;
+        border: 1px solid #d1d5db;
+      }
+
+      .strengths {
+        background: #dcfce7;
+        border-color: #16a34a;
+      }
+      .weaknesses {
+        background: #fef2f2;
+        border-color: #dc2626;
+      }
+      .opportunities {
+        background: #dbeafe;
+        border-color: #2563eb;
+      }
+      .threats {
+        background: #fdf4ff;
+        border-color: #9333ea;
+      }
+
+      .swot-item h4 {
+        margin-top: 0;
+        color: #374151;
+      }
+
+      ul,
+      ol {
+        padding-left: 25px;
+      }
+
+      li {
+        margin: 8px 0;
+      }
+
+      .section {
+        margin-bottom: 50px;
+      }
+    </style>
+  </head>
+  <body style="color: rgb(44, 75, 137);">
+    <div class="header-info">
+      <h1>استراتيجية التسويق الرقمي - شهر واحد<br>1-Month Digital Marketing Strategy</h1>
+      <h2 class="bilingual">
+        <span class="english">Dr. Shirin Jalal El-Din - Pediatric &amp; Sports Nutrition Consultant</span>
+        <span class="arabic">للدكتورة شيرين جلال الدين - استشاري تغذية الأطفال والتغذية الرياضية</span>
+      </h2>
+      <p class="budget-highlight">Budget: 3,500 EGP | الميزانية: 3,500 جنيه مصري</p>
+    </div>
+
+    <div class="toc">
+      <h3 class="bilingual">
+        <span class="english">📋 Table of Contents</span>
+        <span class="arabic">جدول المحتويات 📋</span>
+      </h3>
+      <ul>
+        <li><a href="#section1">1. Executive Summary | الملخص التنفيذي</a></li>
+        <li><a href="#section2">2. Core Pillars | المراكز الأساسية</a></li>
+        <li><a href="#section3">3. Business Overview | نظرة عامة على الأعمال</a></li>
+        <li><a href="#section4">4. Target Audience Analysis | تحليل الجمهور المستهدف</a></li>
+        <li><a href="#section5">5. Competitive Analysis&nbsp;</a></li><li>6<a href="https://www.genspark.ai/agents?id=d53ee048-230c-4c46-a583-33116824ce32#section13" style="--text-decoration: underline; --color: hsl(195, 90%, 32%); --background-color: transparent; background-color: rgb(248, 250, 252); color: rgb(29, 78, 216); transition: background-color 0.2s ease-in-out, color 0.2s ease-in-out, text-decoration 0.2s ease-in-out, box-shadow 0.2s ease-in-out, -webkit-text-decoration 0.2s ease-in-out;">. SWOT Analysis | تحليل نقاط القوة والضعف والفرص والتهديدا</a></li>
+        <li>7<a href="#section6">. Content Strategy | استراتيجية المحتوى</a></li>
+        <li>8<a href="#section7">. Budget Breakdown | تفصيل الميزانية</a></li>
+        <li>9<a href="#section8">. KPIs &amp; Success Metrics | مؤشرات الأداء والمقاييس</a></li>
+        <li>10<a href="#section9">. Implementation Timeline | الجدول الزمني</a></li>
+        <li><a href="#section10">11. Client Testimonials | شهادات العملاء</a></li>
+        <li><a href="#section11">12. Creative Assets Planning | تخطيط الأصول الإبداعية</a></li>
+        <li><a href="#section12">13. Recommendations | التوصيات والملاحظات</a></li>
+      </ul>
+    </div>
+
+    <div class="section" id="section1">
+      <h2 class="bilingual">
+        <span class="english">1. Executive Summary</span>
+        <span class="arabic">1. الملخص التنفيذي</span>
+      </h2>
+      <p>
+        <strong>Main Objective:</strong> Build a strong digital presence for Dr. Shirin in pediatric and sports
+        nutrition consulting through one intensive month, focusing on awareness, engagement, and lead generation in
+        Sheikh Zayed and 6th of October areas.
+      </p>
+      <p class="arabic">
+        <strong>الهدف الرئيسي:</strong> بناء حضور رقمي قوي للدكتورة شيرين في مجال استشارات تغذية الأطفال والتغذية
+        الرياضية خلال شهر واحد مكثف، مع التركيز على زيادة الوعي والمشاركة وجذب العملاء المحتملين في منطقتي الشيخ زايد و6
+        أكتوبر.
+      </p>
+    </div>
+
+    <div class="section" id="section2">
+      <h2 class="bilingual">
+        <span class="english">2. Core Pillars</span>
+        <span class="arabic">2. المراكز الأساسية</span>
+      </h2>
+      <div class="pillars-grid">
+        <div class="pillar-item">
+          <h4>Brand Awareness</h4>
+          <p class="arabic">زيادة الوعي بالعلامة التجارية</p>
+        </div>
+        <div class="pillar-item">
+          <h4>Community Engagement</h4>
+          <p class="arabic">بناء مجتمع متفاعل</p>
+        </div>
+        <div class="pillar-item">
+          <h4>Lead Generation</h4>
+          <p class="arabic">جذب العملاء المحتملين</p>
+        </div>
+        <div class="pillar-item">
+          <h4>Trust &amp; Credibility Building</h4>
+          <p class="arabic">ترسيخ الثقة والمصداقية</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="section" id="section3">
+      <h2 class="bilingual">
+        <span class="english">3. Business Overview</span>
+        <span class="arabic">3. نظرة عامة على الأعمال</span>
+      </h2>
+      <h3 class="bilingual">
+        <span class="english">Core Specializations:</span>
+        <span class="arabic">التخصصات الأساسية:</span>
+      </h3>
+      <ul>
+        <li>Pediatric nutrition consulting | استشارات تغذية الأطفال والرضع</li>
+        <li>Sports nutrition for children and adults | التغذية الرياضية للأطفال والبالغين</li>
+        <li>Therapeutic nutrition programs | برامج التغذية العلاجية</li>
+        <li>Breastfeeding consultation | استشارات الرضاعة الطبيعية</li>
+        <li>Athletes' problems | مشاكل الرياضيين</li>
+        <li>Performance and strength improvement | تحسين الأداء والقوة</li>
+        <li>Reaching top positions | الوصول للمراكز الأولى</li>
+        <li>Increasing muscle strength and endurance | زيادة القوة العضلية والتحمل</li>
+      </ul>
+
+      <h3 class="bilingual">
+        <span class="english">Service Area:</span>
+        <span class="arabic">منطقة الخدمة:</span>
+      </h3>
+      <p>Sheikh Zayed, 6th of October, and surrounding areas | الشيخ زايد، 6 أكتوبر، والمناطق المحيطة</p>
+
+      <h3 class="bilingual">
+        <span class="english">Core Values:</span>
+        <span class="arabic">القيم الأساسية:</span>
+      </h3>
+      <p>
+        Scientific expertise, support &amp; understanding, documented education, creative content | الخبرة العلمية، الدعم
+        والتفهم، التعليم الموثق، المحتوى الإبداعي
+      </p>
+    </div>
+
+    <div class="section" id="section4">
+      <h2 class="bilingual">
+        <span class="english">4. Target Audience Analysis</span>
+        <span class="arabic">4. تحليل الجمهور المستهدف</span>
+      </h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Target Group<br><span class="arabic-cell">الفئة المستهدفة</span></th>
+            <th>Age<br><span class="arabic-cell">العمر</span></th>
+            <th>Main Platform<br><span class="arabic-cell">المنصة الأساسية</span></th>
+            <th>Interests<br><span class="arabic-cell">الاهتمامات</span></th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Mothers<br><span class="arabic-cell">الأمهات</span></td>
+            <td>20-35 years<br><span class="arabic-cell">20-35 سنة</span></td>
+            <td>Facebook</td>
+            <td>Child nutrition, general health<br><span class="arabic-cell">تغذية الأطفال، الصحة العامة</span></td>
+          </tr>
+          <tr>
+            <td>Sports Coaches<br><span class="arabic-cell">المدربين الرياضيين</span></td>
+            <td>25-35 years<br><span class="arabic-cell">25-35 سنة</span></td>
+            <td>Facebook &amp; Instagram</td>
+            <td>Sports nutrition, performance<br><span class="arabic-cell">التغذية الرياضية، الأداء</span></td>
+          </tr>
+          <tr>
+            <td>Working Women<br><span class="arabic-cell">النساء العاملات</span></td>
+            <td>25-40 years<br><span class="arabic-cell">25-40 سنة</span></td>
+            <td>Instagram &amp; Facebook</td>
+            <td>Work-health balance<br><span class="arabic-cell">التوازن بين العمل والصحة</span></td>
+          </tr>
+          <tr>
+            <td>Health-conscious Youth<br><span class="arabic-cell">الشباب المهتم بالصحة</span></td>
+            <td>20-35 years<br><span class="arabic-cell">20-35 سنة</span></td>
+            <td>Instagram &amp; TikTok</td>
+            <td>Fitness, beauty<br><span class="arabic-cell">اللياقة البدنية، الجمال</span></td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h3 class="bilingual">
+        <span class="english">Main Competitors:</span>
+        </h3><h2 class="bilingual" style="--font-size: 1.75rem; --typography-spacing-vertical: 2.625rem; font-weight: 700; font-size: 29.75px; font-family: system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; --color: #24333e;"><span class="english">13. SWOT Analysis</span><span class="arabic">13. تحليل نقاط القوة والضعف والفرص والتهديدات</span></h2><h4 style="box-sizing: border-box; background-repeat: no-repeat; --font-weight: 700; --font-size: 1.25rem; --typography-spacing-vertical: 1.874rem; margin-top: 0px; margin-bottom: 31.858px; color: rgb(55, 65, 81); font-weight: 700; font-size: 21.25px; font-family: system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; --color: #374956;">Strengths | نقاط القوة</h4><h4 style="--font-size: 1.25rem; --typography-spacing-vertical: 1.874rem; margin-top: 0px; margin-bottom: 31.858px; color: rgb(55, 65, 81); font-weight: 700; font-size: 21.25px; font-family: system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; --color: #374956;"><div class="swot-item strengths" style="color: rgb(51, 51, 51); font-family: &quot;Open Sans&quot;, Arial, sans-serif; font-size: 17px; font-weight: 400;"><ul style="padding-inline-start: 17px; margin-bottom: 25.5px; color: rgb(65, 84, 98); font-weight: 400; font-size: 17px;"><li>Dual specialization pediatric + sports nutrition | تخصص مزدوج في تغذية الأطفال والرياضيين</li><li>Physical presence in target areas | وجود فيزيائي في المناطق المستهدفة</li><li>Clear buyer personas | شخصيات المشترين واضحة</li><li>Supportive tone for mothers | نبرة داعمة للأمهات</li></ul></div></h4><h4 style="--font-size: 1.25rem; --typography-spacing-vertical: 1.874rem; margin-top: 0px; margin-bottom: 31.858px; color: rgb(55, 65, 81); font-weight: 700; font-size: 21.25px; font-family: system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; --color: #374956;">Weaknesses | نقاط الضعف</h4><h4 style="--font-size: 1.25rem; --typography-spacing-vertical: 1.874rem; margin-top: 0px; margin-bottom: 31.858px; color: rgb(55, 65, 81); font-weight: 700; font-size: 21.25px; font-family: system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; --color: #374956;"><div class="swot-item weaknesses" style="color: rgb(51, 51, 51); font-family: &quot;Open Sans&quot;, Arial, sans-serif; font-size: 17px; font-weight: 400;"><ul style="padding-inline-start: 17px; margin-bottom: 25.5px; color: rgb(65, 84, 98); font-weight: 400; font-size: 17px;"><li>High reliance on awareness vs direct leads | اعتماد عالي على الوعي مقابل العملاء المباشرين</li><li>Limited resources for sustained content | موارد محدودة للمحتوى المستدام</li><li>Not all platforms suitable for medical content | ليست كل المنصات مناسبة للمحتوى الطبي</li></ul></div></h4><h4 style="--font-size: 1.25rem; --typography-spacing-vertical: 1.874rem; margin-top: 0px; margin-bottom: 31.858px; color: rgb(55, 65, 81); font-weight: 700; font-size: 21.25px; font-family: system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; --color: #374956;">Opportunities | الفرص</h4><h4 style="--font-size: 1.25rem; --typography-spacing-vertical: 1.874rem; margin-top: 0px; margin-bottom: 31.858px; color: rgb(55, 65, 81); font-weight: 700; font-size: 21.25px; font-family: system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; --color: #374956;"><div class="swot-item opportunities" style="color: rgb(51, 51, 51); font-family: &quot;Open Sans&quot;, Arial, sans-serif; font-size: 17px; font-weight: 400;"><ul style="padding-inline-start: 17px; margin-bottom: 25.5px; color: rgb(65, 84, 98); font-weight: 400; font-size: 17px;"><li>Rising demand for health/nutrition | طلب متزايد على الصحة/التغذية</li><li>Greater awareness among new mothers | وعي أكبر بين الأمهات الجدد</li><li>Local influencer collaboration potential | إمكانية التعاون مع المؤثرين المحليين</li></ul></div></h4><h4 style="--font-size: 1.25rem; --typography-spacing-vertical: 1.874rem; margin-top: 0px; margin-bottom: 31.858px; color: rgb(55, 65, 81); font-weight: 700; font-size: 21.25px; font-family: system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; --color: #374956;">Threats | التهديدات</h4><h4 style="--font-size: 1.25rem; --typography-spacing-vertical: 1.874rem; margin-top: 0px; margin-bottom: 31.858px; color: rgb(55, 65, 81); font-weight: 700; font-size: 21.25px; font-family: system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; --color: #374956;"><div class="swot-item threats" style="color: rgb(51, 51, 51); font-family: &quot;Open Sans&quot;, Arial, sans-serif; font-size: 17px; font-weight: 400;"><ul style="padding-inline-start: 17px; margin-bottom: 25.5px; color: rgb(65, 84, 98); font-weight: 400; font-size: 17px;"><li>High competition in market | منافسة عالية في السوق</li><li>Platform algorithm changes | تغييرات خوارزميات المنصات</li><li>Bigger competitors outspending | منافسون أكبر ينفقون أكثر</li><li>Content regulation issues | قضايا تنظيم المحتوي</li></ul></div></h4><h3 class="bilingual"><span class="arabic">المنافسين الرئيسيين:</span>
+      </h3>
+      <ul>
+        <li>Dr. Sayed Fateh | د. سيد فاتح</li>
+        <li>Dr. Laila Gamal | د. ليلى جميل</li>
+      </ul>
+    </div>
+
+    <div class="section" id="section5">
+      <h2 class="bilingual">
+        <span class="english">5. Competitive Analysis</span>
+        <span class="arabic">5. تحليل المنافسين</span>
+      </h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Competitor<br><span class="arabic-cell">المنافس</span></th>
+            <th>Strengths<br><span class="arabic-cell">نقاط القوة</span></th>
+            <th>Content Style<br><span class="arabic-cell">أسلوب المحتوى</span></th>
+            <th>Available Opportunities<br><span class="arabic-cell">الفرص المتاحة</span></th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Dr. Sayed Fateh<br><span class="arabic-cell">د. سيد فاتح</span></td>
+            <td>
+              Long experience in pediatrics and therapeutic nutrition<br><span class="arabic-cell">خبرة طويلة في طب الأطفال والتغذية العلاجية</span>
+            </td>
+            <td>Direct, specialized medical content<br><span class="arabic-cell">محتوى طبي مباشر ومتخصص</span></td>
+            <td>
+              Provide simpler content closer to young mothers<br><span class="arabic-cell">تقديم محتوى أبسط وأقرب للأمهات الشابات</span>
+            </td>
+          </tr>
+          <tr>
+            <td>Dr. Laila Gamal<br><span class="arabic-cell">د. ليلى جميل</span></td>
+            <td>
+              Specialization in therapeutic nutrition and weight management<br><span class="arabic-cell">تخصص في التغذية العلاجية والسمنة والنحافة</span>
+            </td>
+            <td>
+              Specialized content for women and children<br><span class="arabic-cell">محتوى متخصص للنساء والأطفال</span>
+            </td>
+            <td>
+              Expand to address fathers and athletes too<br><span class="arabic-cell">التوسع لمخاطبة الآباء والرياضيين أيضاً</span>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="section" id="section6">
+      <h2 class="bilingual">
+        <span class="english">6. Content Strategy</span>
+        <span class="arabic">6. استراتيجية المحتوى - شهر واحد</span>
+      </h2>
+      <h3 class="bilingual">
+        <span class="english">Core Content Types:</span>
+        <span class="arabic">أنواع المحتوى الأساسية:</span>
+      </h3>
+      <ul>
+        <li>Short educational videos | فيديوهات تعليمية قصيرة</li>
+        <li>Interactive posts: Q&amp;A, polls | منشورات تفاعلية: أسئلة وأجوبة، استطلاعات</li>
+        <li>Educational infographics: 8 monthly designs | إنفوجرافيك تعليمي: 8 تصاميم شهرياً</li>
+        <li>Personal stories: client experiences, daily tips | قصص شخصية: تجارب العملاء، نصائح يومية</li>
+        <li>Live sessions: 2 sessions weekly | جلسات مباشرة: جلستان أسبوعياً</li>
+      </ul>
+
+      <h3 class="bilingual">
+        <span class="english">Weekly Content Plan:</span>
+        <span class="arabic">خطة المحتوى الأسبوعية:</span>
+      </h3>
+
+      <div class="week-schedule">
+        <h4>Week 1 | الأسبوع الأول</h4>
+        <p>Breastfeeding nutrition basics, common breastfeeding myths, allergy signs in children, sports supplements</p>
+        <p class="arabic">
+          أساسيات تغذية الرضع، أخطاء شائعة في الرضاعة الطبيعية، علامات الحساسية عند الأطفال، المكملات الغذائية للرياضيين
+        </p>
+      </div>
+
+      <div class="week-schedule">
+        <h4>Week 2 | الأسبوع الثاني</h4>
+        <p>Pre/post workout nutrition, 7-day healthy eating challenge, quick healthy meals, working mothers tips</p>
+        <p class="arabic">
+          التغذية قبل وبعد التمرين، تحدي الأكل الصحي لمدة 7 أيام، وجبات سريعة وصحية، نصائح للأمهات العاملات
+        </p>
+      </div>
+
+      <div class="week-schedule">
+        <h4>Week 3 | الأسبوع الثالث</h4>
+        <p>
+          Food introduction schedule for children, proper hydration for athletes, building healthy food environment for
+          children
+        </p>
+        <p class="arabic">جدول إدخال الطعام للأطفال، الترطيب الصحيح للرياضيين، بناء بيئة غذائية صحية للأطفال</p>
+      </div>
+
+      <div class="week-schedule">
+        <h4>Week 4 | الأسبوع الرابع</h4>
+        <p>
+          Nutrition for ideal weight, 2-minute healthy recipes, hair-skin nutrition tips, dealing with emotional eating,
+          monthly summary and evaluation
+        </p>
+        <p class="arabic">
+          التغذية للحصول على الوزن المثالي، وصفات صحية في دقيقتين، نصائح للبشرة والشعر من خلال التغذية، التعامل مع الأكل
+          العاطفي، تلخيص وتقييم الشهر
+        </p>
+      </div>
+    </div>
+
+    <div class="section" id="section7">
+      <h2 class="bilingual">
+        <span class="english">7. Budget Breakdown - 3,500 EGP</span>
+        <span class="arabic">7. تفصيل الميزانية - 3,500 جنيه</span>
+      </h2>
+      <table class="budget-table">
+        <thead>
+          <tr>
+            <th>Item<br><span class="arabic-cell">البند</span></th>
+            <th>Amount (EGP)<br><span class="arabic-cell">المبلغ (جنيه)</span></th>
+            <th>Percentage<br><span class="arabic-cell">النسبة</span></th>
+            <th>Description<br><span class="arabic-cell">الوصف</span></th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Facebook Ads<br><span class="arabic-cell">إعلانات Facebook</span></td>
+            <td>1,400</td>
+            <td>40%</td>
+            <td>Targeting mothers &amp; coaches<br><span class="arabic-cell">استهداف الأمهات والمدربين</span></td>
+          </tr>
+          <tr>
+            <td>Instagram Ads<br><span class="arabic-cell">إعلانات Instagram</span></td>
+            <td>1,050</td>
+            <td>30%</td>
+            <td>
+              Targeting youth &amp; working women<br><span class="arabic-cell">استهداف الشباب والنساء العاملات</span>
+            </td>
+          </tr>
+          <tr>
+            <td>TikTok Ads<br><span class="arabic-cell">إعلانات TikTok</span></td>
+            <td>700</td>
+            <td>20%</td>
+            <td>Targeting young people<br><span class="arabic-cell">استهداف الشباب الصغير</span></td>
+          </tr>
+          <tr>
+            <td>Content Production<br><span class="arabic-cell">إنتاج المحتوى</span></td>
+            <td>350</td>
+            <td>10%</td>
+            <td>Design, shooting, editing<br><span class="arabic-cell">تصميم، تصوير، مونتاج</span></td>
+          </tr>
+          <tr class="total-row">
+            <td>
+              <strong>Total<br><span class="arabic-cell">المجموع الكلي</span></strong>
+            </td>
+            <td><strong>3,500</strong></td>
+            <td><strong>100%</strong></td>
+            <td>
+              <strong>Complete monthly budget<br><span class="arabic-cell">الميزانية الشهرية الكاملة</span></strong>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h3 class="bilingual">
+        <span class="english">Budget by Objectives:</span>
+        <span class="arabic">توزيع الميزانية حسب الأهداف:</span>
+      </h3>
+      <ul>
+        <li>1,400 EGP (40%): زيادة الوصول والانطباعات | Reach &amp; Impressions</li>
+        <li>1,050 EGP (30%): بناء المجتمع والمشاركة | Community Building &amp; Engagement</li>
+        <li>700 EGP (20%): جذب العملاء المحتملين | Lead Generation</li>
+        <li>350 EGP (10%): إعادة الاستهداف | Retargeting</li>
+      </ul>
+    </div>
+
+    <div class="section" id="section8">
+      <h2 class="bilingual">
+        <span class="english">8. KPIs and Success Metrics</span>
+        <span class="arabic">8. مؤشرات الأداء والمقاييس</span>
+      </h2>
+      <table>
+        <thead>
+          <tr>
+            <th>KPI<br><span class="arabic-cell">المؤشر</span></th>
+            <th>Monthly Target<br><span class="arabic-cell">الهدف الشهري</span></th>
+            <th>Weekly Target<br><span class="arabic-cell">الهدف الأسبوعي</span></th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Engagement Rate<br><span class="arabic-cell">معدل المشاركة</span></td>
+            <td>5%</td>
+            <td>1.25%</td>
+          </tr>
+          <tr>
+            <td>Monthly Reach<br><span class="arabic-cell">الوصول الشهري</span></td>
+            <td>25,000</td>
+            <td>6,250</td>
+          </tr>
+          <tr>
+            <td>Impressions<br><span class="arabic-cell">الانطباعات</span></td>
+            <td>100,000</td>
+            <td>25,000</td>
+          </tr>
+          <tr>
+            <td>New Followers - Facebook<br><span class="arabic-cell">المتابعون الجدد - Facebook</span></td>
+            <td>300</td>
+            <td>75</td>
+          </tr>
+          <tr>
+            <td>New Followers - Instagram<br><span class="arabic-cell">المتابعون الجدد - Instagram</span></td>
+            <td>500</td>
+            <td>125</td>
+          </tr>
+          <tr>
+            <td>New Followers - TikTok<br><span class="arabic-cell">المتابعون الجدد - TikTok</span></td>
+            <td>400</td>
+            <td>100</td>
+          </tr>
+          <tr>
+            <td>Potential Clients<br><span class="arabic-cell">العملاء المحتملين</span></td>
+            <td>50</td>
+            <td>12-13</td>
+          </tr>
+          <tr>
+            <td>Booked Appointments<br><span class="arabic-cell">المواعيد المحجوزة</span></td>
+            <td>15</td>
+            <td>3-4</td>
+          </tr>
+          <tr>
+            <td>Cost Per Lead<br><span class="arabic-cell">تكلفة العميل المحتمل</span></td>
+            <td>70 EGP<br><span class="arabic-cell">70 جنيه</span></td>
+            <td>-</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="section" id="section9">
+      <h2 class="bilingual">
+        <span class="english">9. Weekly Implementation Timeline</span>
+        <span class="arabic">9. الجدول الزمني الأسبوعي</span>
+      </h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Week<br><span class="arabic-cell">الأسبوع</span></th>
+            <th>Main Activities<br><span class="arabic-cell">الأنشطة الرئيسية</span></th>
+            <th>Required Content<br><span class="arabic-cell">المحتوى المطلوب</span></th>
+            <th>Main Platform<br><span class="arabic-cell">المنصة الأساسية</span></th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Week 1<br><span class="arabic-cell">الأسبوع الأول</span></td>
+            <td>
+              Account setup &amp; optimization, first ad campaign launch, introductory live session, start daily content<br><span class="arabic-cell">إعداد الحسابات وتحسينها، إطلاق أول حملة إعلانية، جلسة مباشرة تعريفية، بداية نشر المحتوى اليومي</span>
+            </td>
+            <td>
+              8 educational posts, 3 short videos, 2 infographics<br><span class="arabic-cell">8 منشورات تعليمية، 3 فيديوهات قصيرة، 2 إنفوجرافيك</span>
+            </td>
+            <td>All Platforms<br><span class="arabic-cell">جميع المنصات</span></td>
+          </tr>
+          <tr>
+            <td>Week 2<br><span class="arabic-cell">الأسبوع الثاني</span></td>
+            <td>
+              Community building, increase interaction &amp; engagement, launch health challenge, initial performance
+              analysis<br><span class="arabic-cell">بناء المجتمع، زيادة التفاعل والمشاركة، إطلاق تحدي صحي، تحليل الأداء الأولي</span>
+            </td>
+            <td>
+              10 diverse posts, 4 educational videos, 2 infographics, Q&amp;A session<br><span class="arabic-cell">10 منشورات متنوعة، 4 فيديوهات تعليمية، 2 إنفوجرافيك، جلسة أسئلة وأجوبة</span>
+            </td>
+            <td>All Platforms<br><span class="arabic-cell">جميع المنصات</span></td>
+          </tr>
+          <tr>
+            <td>Week 3<br><span class="arabic-cell">الأسبوع الثالث</span></td>
+            <td>
+              Expand reach, focus on customer attraction, intensive interaction with followers, live consultation
+              session<br><span class="arabic-cell">توسيع الوصول، التركيز على جذب العملاء، تفاعل مكثف مع المتابعين، جلسة استشارات مباشرة</span>
+            </td>
+            <td>
+              12 advanced posts, 5 specialized videos, 2 infographics, advanced interactive content<br><span class="arabic-cell">12 منشور متقدم، 5 فيديوهات متخصصة، 2 إنفوجرافيك، محتوى تفاعلي متقدم</span>
+            </td>
+            <td>All Platforms<br><span class="arabic-cell">جميع المنصات</span></td>
+          </tr>
+          <tr>
+            <td>Week 4<br><span class="arabic-cell">الأسبوع الرابع</span></td>
+            <td>
+              Strengthening &amp; evaluation, strengthen relationships with followers, intensive retargeting campaigns,
+              comprehensive performance evaluation<br><span class="arabic-cell">التقوية والتقييم، تقوية العلاقات مع المتابعين، حملات إعادة استهداف مكثفة، إعداد تقييم شامل للأداء</span>
+            </td>
+            <td>
+              10 interactive posts, 4 summary videos, 2 infographics, evaluation session<br><span class="arabic-cell">10 منشورات تفاعلية، 4 فيديوهات تلخيصية، 2 إنفوجرافيك، جلسة تقييم</span>
+            </td>
+            <td>All Platforms<br><span class="arabic-cell">جميع المنصات</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="section" id="section10">
+      <h2 class="bilingual">
+        <span class="english">10. Client Testimonials</span>
+        <span class="arabic">10. شهادات العملاء</span>
+      </h2>
+
+      <div class="testimonial">
+        <p>
+          "Dr. Shirin helped me greatly in improving my child's nutrition and solving breastfeeding problems. Her advice
+          is practical and very effective."
+        </p>
+        <p class="arabic">
+          "ساعدتني الدكتورة شيرين كثيراً في تحسين تغذية طفلي وحل مشاكل الرضاعة. نصائحها عملية وفعالة جداً."
+        </p>
+      </div>
+
+      <div class="testimonial">
+        <p>"The sports nutrition program Dr. Shirin created significantly improved my athletic performance."</p>
+        <p class="arabic">"برنامج التغذية الرياضية الذي وضعته الدكتورة شيرين حسن أدائي الرياضي بشكل ملحوظ."</p>
+      </div>
+
+      <div class="testimonial">
+        <p>
+          "As a working mother, Dr. Shirin's advice was practical and suitable for my circumstances. She helped me
+          organize my children's nutrition in a healthy way."
+        </p>
+        <p class="arabic">
+          "كأم عاملة، كانت نصائح الدكتورة شيرين عملية ومناسبة لظروفي. ساعدتني في تنظيم تغذية أطفالي بطريقة صحية."
+        </p>
+      </div>
+    </div>
+
+    <div class="section" id="section11">
+      <h2 class="bilingual">
+        <span class="english">11. Creative Assets Planning</span>
+        <span class="arabic">11. تخطيط الأصول الإبداعية</span>
+      </h2>
+
+      <h3 class="bilingual">
+        <span class="english">Monthly Production Requirements:</span>
+        <span class="arabic">متطلبات الإنتاج الشهرية:</span>
+      </h3>
+      <ul>
+        <li>Facebook &amp; Instagram: 5 Educational Videos (3-5 min) | 5 فيديوهات تعليمية (3-5 دقائق)</li>
+        <li>Instagram &amp; TikTok: 15 Short Reels (15-60 sec) | 15 ريل قصير (15-60 ثانية)</li>
+        <li>All Platforms: 8 Live Sessions (15-20 min each) | 8 جلسات مباشرة (15-20 دقيقة لكل جلسة)</li>
+        <li>All Platforms: 8 Infographics (1080×1080 px) | 8 إنفوجرافيك (1080×1080 بكسل)</li>
+      </ul>
+
+      <h3 class="bilingual">
+        <span class="english">Visual Identity Guidelines:</span>
+        <span class="arabic">إرشادات الهوية البصرية:</span>
+      </h3>
+      <ul>
+        <li>
+          <strong>Colors:</strong> Blue, white, healthy/trustworthy colors | الألوان: الأزرق، الأبيض، ألوان صحية وموثوقة
+        </li>
+        <li><strong>Fonts:</strong> Cairo (Arabic), Open Sans (English) | الخطوط: Cairo (عربي)، Open Sans (إنجليزي)</li>
+        <li>
+          <strong>Images:</strong> Nutrition, children, sports, healthy food | الصور: التغذية، الأطفال، الرياضة، الطعام
+          الصحي
+        </li>
+      </ul>
+    </div>
+
+    <div class="section" id="section12">
+      <h2 class="bilingual">
+        <span class="english">12. Recommendations</span>
+        <span class="arabic">12. التوصيات والملاحظات</span>
+      </h2>
+
+      <h3 class="bilingual">
+        <span class="english">Immediate Recommendations:</span>
+        <span class="arabic">التوصيات الفورية:</span>
+      </h3>
+      <ol>
+        <li>
+          Start with Facebook &amp; Instagram, gradually add TikTok in week 1 | البدء بـ Facebook و Instagram، وإضافة TikTok
+          تدريجياً في الأسبوع الأول
+        </li>
+        <li>
+          Focus on live, interactive content for trust building | التركيز على المحتوى المباشر والتفاعلي لبناء الثقة
+        </li>
+        <li>Use at least 2 live sessions per week | استخدام جلستين مباشرتين على الأقل أسبوعياً</li>
+        <li>Always include clear call-to-action in all content | تضمين دعوة واضحة للعمل في جميع المحتوى دائماً</li>
+      </ol>
+
+      <h3 class="bilingual">
+        <span class="english">Success Tips:</span>
+        <span class="arabic">نصائح للنجاح:</span>
+      </h3>
+      <ul>
+        <li>Monitor performance daily | مراقبة الأداء يومياً</li>
+        <li>Reply to all comments/messages within 2-4 hours | الرد على جميع التعليقات/الرسائل خلال 2-4 ساعات</li>
+        <li>
+          Use local reviews/examples from Sheikh Zayed &amp; 6th of October | استخدام مراجعات/أمثلة محلية من الشيخ زايد و6
+          أكتوبر
+        </li>
+        <li>Share real client stories (with permission) | مشاركة قصص العملاء الحقيقية (بإذن)</li>
+        <li>Vary content types (educational, stories, interactive) | تنويع أنواع المحتوى (تعليمي، قصص، تفاعلي)</li>
+      </ul>
+
+      <h3 class="bilingual">
+        <span class="english">Emergency Plan:</span>
+        <span class="arabic">الخطة الطارئة:</span>
+      </h3>
+      <p>
+        If required goals not met in 2 weeks, redirect 50% of TikTok budget to Facebook, increase live sessions to
+        3/week, boost focus on direct educational content.
+      </p>
+      <p class="arabic">
+        إذا لم يتم تحقيق الأهداف المطلوبة في أسبوعين، إعادة توجيه 50% من ميزانية TikTok إلى Facebook، زيادة الجلسات
+        المباشرة إلى 3/أسبوع، تعزيز التركيز على المحتوى التعليمي المباشر.</p></div>
+
+    <footer style="text-align: center; margin-top: 60px; padding-top: 30px; border-top: 2px solid #e2e8f0; color: #6b7280">
+      <p><strong>Content prepared by:</strong> Mostafa Reda Elmorsy, Digital Marketer (2025)</p>
+      <p class="arabic"><strong>المحتوى من إعداد:</strong> مصطفى رضا المرسي، مسوق رقمي (2025)</p>
+    </footer>
+  
+
+</body></html>
